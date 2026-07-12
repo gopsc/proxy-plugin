@@ -2,7 +2,7 @@
   "manifest_version": 2,
   "name": "Proxy Redirect",
   "version": "1.0",
-  "description": "将请求重定向到代理服务器 http://47.76.185.150:9201，并在 Target-Url 头中携带原始 URL（不带路径）",
+  "description": "将请求重定向到代理服务器 http://dnfs.qsont.love:9201，并在 Target-Url 头中携带原始 URL（不带路径）",
   "permissions": [
     "webRequest",
     "webRequestBlocking",
